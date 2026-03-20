@@ -1,0 +1,17 @@
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\bin\Debug\net8.0\Generic-Crud.BusinessLogic.deps.json
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\bin\Debug\net8.0\Generic-Crud.BusinessLogic.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\bin\Debug\net8.0\Generic-Crud.BusinessLogic.pdb
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\bin\Debug\net8.0\Generic-Crud.DataAccess.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\bin\Debug\net8.0\Generic-Crud.Entities.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\bin\Debug\net8.0\Generic-Crud.DataAccess.pdb
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\bin\Debug\net8.0\Generic-Crud.Entities.pdb
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\Generic-Crud.BusinessLogic.csproj.AssemblyReference.cache
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\Generic-Crud.BusinessLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\Generic-Crud.BusinessLogic.AssemblyInfoInputs.cache
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\Generic-Crud.BusinessLogic.AssemblyInfo.cs
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\Generic-Crud.BusinessLogic.csproj.CoreCompileInputs.cache
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\Generic-.3BBBE8EF.Up2Date
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\Generic-Crud.BusinessLogic.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\refint\Generic-Crud.BusinessLogic.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\Generic-Crud.BusinessLogic.pdb
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.BusinessLogic\obj\Debug\net8.0\ref\Generic-Crud.BusinessLogic.dll

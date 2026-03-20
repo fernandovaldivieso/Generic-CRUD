@@ -1,0 +1,17 @@
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\bin\Debug\net8.0\Generic-Crud.DataAccess.deps.json
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\bin\Debug\net8.0\Generic-Crud.DataAccess.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\bin\Debug\net8.0\Generic-Crud.DataAccess.pdb
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\bin\Debug\net8.0\Generic-Crud.Entities.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\bin\Debug\net8.0\Generic-Crud.Entities.pdb
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\Generic-Crud.DataAccess.csproj.AssemblyReference.cache
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\Generic-Crud.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\Generic-Crud.DataAccess.AssemblyInfoInputs.cache
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\Generic-Crud.DataAccess.AssemblyInfo.cs
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\Generic-Crud.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\Generic-.D83E62AC.Up2Date
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\Generic-Crud.DataAccess.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\refint\Generic-Crud.DataAccess.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\Generic-Crud.DataAccess.pdb
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\ref\Generic-Crud.DataAccess.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\bin\Debug\net8.0\Generic-Crud.DataAccess.runtimeconfig.json
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.DataAccess\obj\Debug\net8.0\Generic-Crud.DataAccess.genruntimeconfig.cache

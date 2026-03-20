@@ -1,0 +1,11 @@
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\bin\Debug\net8.0\Generic-Crud.Entities.deps.json
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\bin\Debug\net8.0\Generic-Crud.Entities.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\bin\Debug\net8.0\Generic-Crud.Entities.pdb
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\obj\Debug\net8.0\Generic-Crud.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\obj\Debug\net8.0\Generic-Crud.Entities.AssemblyInfoInputs.cache
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\obj\Debug\net8.0\Generic-Crud.Entities.AssemblyInfo.cs
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\obj\Debug\net8.0\Generic-Crud.Entities.csproj.CoreCompileInputs.cache
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\obj\Debug\net8.0\Generic-Crud.Entities.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\obj\Debug\net8.0\refint\Generic-Crud.Entities.dll
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\obj\Debug\net8.0\Generic-Crud.Entities.pdb
+C:\Users\ovaldivieso\Desktop\GenericCrudAPI\Generic-Crud\src\Generic-Crud.Entities\obj\Debug\net8.0\ref\Generic-Crud.Entities.dll
